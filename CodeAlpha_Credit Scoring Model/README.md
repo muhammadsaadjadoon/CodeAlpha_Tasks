@@ -241,7 +241,7 @@ The visual tour follows the real Credora workflow in a clean, full-width sequenc
 
 ---
 
-## 06 · Model Analytics — Logistic Regression
+## 06 · Model Analytics: Logistic Regression
 
 <a href="./docs/screenshots/11-model-analytics-logistic-regression.png">
   <img src="./docs/screenshots/11-model-analytics-logistic-regression.png" alt="Credora Logistic Regression model analytics" width="100%">
@@ -327,7 +327,7 @@ The visual tour follows the real Credora workflow in a clean, full-width sequenc
 - Structured applicant, employment, income, debt, savings, loan and credit-history inputs
 - Backend inference from the active Joblib model artifact
 - Probability and confidence output
-- 300–850 score mapping
+- 300-850 score mapping
 - Four risk bands
 - Recommendation status
 - Positive-factor, risk-factor and improvement-message generation
@@ -490,7 +490,7 @@ For the Kaggle-style `loan_status` field, the project normalizes the target so t
 
 The following results were reproduced from the supplied project snapshot using the repository's own training command and datasets.
 
-## Included synthetic dataset — 2,600 records
+## Included synthetic dataset: 2,600 records
 
 ```powershell
 python -m app.ml.train --dataset synthetic
@@ -502,7 +502,7 @@ python -m app.ml.train --dataset synthetic
 | Random Forest | **74.83%** | 77.70% | **85.68%** | **81.49%** | 80.23% | Candidate |
 | Decision Tree | 67.31% | 79.61% | 66.49% | 72.46% | 73.16% | Candidate |
 
-### Confusion matrices — synthetic benchmark
+### Confusion matrices: synthetic benchmark
 
 | Model | TN | FP | FN | TP |
 |---|---:|---:|---:|---:|
@@ -512,7 +512,7 @@ python -m app.ml.train --dataset synthetic
 
 The screenshots in this README show this 2,600-record benchmark, where Logistic Regression is displayed as the production model because it has the highest ROC-AUC under the project's selection rule.
 
-## Included Kaggle dataset — 32,405 clean records
+## Included Kaggle dataset: 32,405 clean records
 
 ```powershell
 python -m app.ml.train --dataset kaggle
@@ -530,7 +530,7 @@ python -m app.ml.train --dataset kaggle
 
 # Credit Score and Risk Mapping
 
-Runtime inference converts the model's positive-class probability into a 300–850 score:
+Runtime inference converts the model's positive-class probability into a 300-850 score:
 
 ```text
 credit_score = 300 + probability × (850 - 300)
@@ -542,10 +542,10 @@ The result is clamped to the supported range and rounded to an integer.
 
 | Score | Risk Level |
 |---:|---|
-| `750–850` | Low Risk |
-| `670–749` | Moderate Risk |
-| `580–669` | Elevated Risk |
-| `300–579` | High Risk |
+| `750-850` | Low Risk |
+| `670-749` | Moderate Risk |
+| `580-669` | Elevated Risk |
+| `300-579` | High Risk |
 
 ## Recommendation mapping implemented by the backend
 
@@ -962,7 +962,7 @@ Recommended local environment:
 
 # Run the Application
 
-## Windows PowerShell — recommended local setup
+## Windows PowerShell: recommended local setup
 
 ### 1. Backend
 

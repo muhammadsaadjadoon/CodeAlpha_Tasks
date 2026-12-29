@@ -150,11 +150,11 @@ The screenshots below follow the actual user journey from secure access to asses
 <tr>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/01-sign-in.png"><img src="./docs/screenshots/01-sign-in.png" alt="HeartTrack secure sign in" width="100%"></a>
-<br><sub><strong>Secure Sign In</strong> — focused access screen, pre-filled development demo account, protected-session messaging, and direct account creation.</sub>
+<br><sub><strong>Secure Sign In</strong>: focused access screen, pre-filled development demo account, protected-session messaging, and direct account creation.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/02-create-account.png"><img src="./docs/screenshots/02-create-account.png" alt="HeartTrack account creation" width="100%"></a>
-<br><sub><strong>Create Account</strong> — validated name, email, password, confirmation, and password-strength feedback in the same visual system.</sub>
+<br><sub><strong>Create Account</strong>: validated name, email, password, confirmation, and password-strength feedback in the same visual system.</sub>
 </td>
 </tr>
 </table>
@@ -183,21 +183,21 @@ The assessment UI divides the model inputs into four logical stages so users are
 <tr>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/05-new-assessment-step-1.png"><img src="./docs/screenshots/05-new-assessment-step-1.png" alt="HeartTrack assessment step one" width="100%"></a>
-<br><sub><strong>Step 1 · Patient & Symptoms</strong> — age, sex, and chest-pain category with live completion state and input guidance.</sub>
+<br><sub><strong>Step 1 · Patient & Symptoms</strong>: age, sex, and chest-pain category with live completion state and input guidance.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/17-new-assessment-step-4.png"><img src="./docs/screenshots/17-new-assessment-step-4.png" alt="HeartTrack assessment final review" width="100%"></a>
-<br><sub><strong>Step 4 · Imaging & Review</strong> — final vessel and thallium inputs, complete 13-feature summary, and explicit calculate action.</sub>
+<br><sub><strong>Step 4 · Imaging & Review</strong>: final vessel and thallium inputs, complete 13-feature summary, and explicit calculate action.</sub>
 </td>
 </tr>
 </table>
 
 The four stages are:
 
-1. **Patient & symptoms** — age, sex, chest-pain category.
-2. **Vitals & laboratory** — resting blood pressure, cholesterol, fasting blood sugar.
-3. **ECG & exercise** — resting ECG, maximum heart rate, exercise-induced angina, ST depression, slope.
-4. **Imaging & review** — number of major vessels and thallium stress-test result.
+1. **Patient & symptoms**: age, sex, chest-pain category.
+2. **Vitals & laboratory**: resting blood pressure, cholesterol, fasting blood sugar.
+3. **ECG & exercise**: resting ECG, maximum heart rate, exercise-induced angina, ST depression, slope.
+4. **Imaging & review**: number of major vessels and thallium stress-test result.
 
 ---
 
@@ -233,11 +233,11 @@ A second example demonstrates how the same interface behaves for a different fea
 <tr>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/09-dataset-lab.png"><img src="./docs/screenshots/09-dataset-lab.png" alt="HeartTrack dataset lab" width="100%"></a>
-<br><sub><strong>Dataset Lab</strong> — source cohorts, record counts, missing-value profile, the 13 model features, and data notes.</sub>
+<br><sub><strong>Dataset Lab</strong>: source cohorts, record counts, missing-value profile, the 13 model features, and data notes.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="./docs/screenshots/10-clinical-guide-1.png"><img src="./docs/screenshots/10-clinical-guide-1.png" alt="HeartTrack clinical guide" width="100%"></a>
-<br><sub><strong>Clinical Guide</strong> — expected ranges, units, categories, field codes, and plain-language descriptions for every input.</sub>
+<br><sub><strong>Clinical Guide</strong>: expected ranges, units, categories, field codes, and plain-language descriptions for every input.</sub>
 </td>
 </tr>
 </table>
@@ -523,8 +523,8 @@ HeartTrack uses the processed **UCI Heart Disease** cohorts included in the repo
 
 The historical disease-severity value is converted to a binary target:
 
-- `0` — no recorded heart disease;
-- `1` — recorded heart disease.
+- `0`: no recorded heart disease;
+- `1`: recorded heart disease.
 
 The source cohort is preserved for reporting but is **not used as a predictive feature**.
 
@@ -711,7 +711,7 @@ The repository is configured for:
 
 The frontend/backend can also be started manually on another operating system, but the included scripts are Windows-first.
 
-### Option A — Complete automated setup
+### Option A: Complete automated setup
 
 From the repository root in PowerShell:
 
@@ -744,7 +744,7 @@ Frontend: http://localhost:5173
 API docs: http://localhost:8000/docs
 ```
 
-### Option B — Manual setup
+### Option B: Manual setup
 
 #### 1. Clone
 
@@ -1026,7 +1026,7 @@ HeartTrack includes several application-level safeguards appropriate for a serio
 
 ## Configuration
 
-### Backend — `backend/.env`
+### Backend: `backend/.env`
 
 ```dotenv
 HEARTTRACK_APP_ENV=development
@@ -1038,7 +1038,7 @@ HEARTTRACK_COOKIE_SECURE=false
 HEARTTRACK_SESSION_MINUTES=60
 ```
 
-### Frontend — `frontend/.env`
+### Frontend: `frontend/.env`
 
 ```dotenv
 VITE_API_BASE=/api

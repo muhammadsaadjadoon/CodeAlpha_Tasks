@@ -86,7 +86,7 @@ WriteLens turns a handwritten mark into an explainable character prediction thro
 
 A user can authenticate, upload a handwriting image or draw directly with a mouse/touch/pen, choose a recognition mode, submit the sample, and receive a ranked prediction from a registered TorchScript model. The response includes the leading class, confidence, top alternatives, the normalized `28 × 28` model input, model version, and source metadata.
 
-The application separates **temporary handwriting input** from **persistent recognition metadata**. Raw uploaded or drawn handwriting is processed for the current request and is not added to the user's history. History retains the useful analytical output—prediction, probabilities, model identity, source type, foreground ratio, and timestamp—without retaining the original handwriting image.
+The application separates **temporary handwriting input** from **persistent recognition metadata**. Raw uploaded or drawn handwriting is processed for the current request and is not added to the user's history. History retains the useful analytical output: prediction, probabilities, model identity, source type, foreground ratio, and timestamp, without retaining the original handwriting image.
 
 > WriteLens demonstrates product design, frontend engineering, backend architecture, authentication, privacy-aware data handling, computer vision, deep learning, reproducible evaluation, and deployable model inference in one coherent system.
 
@@ -410,11 +410,11 @@ The difference between overall accuracy and Macro F1 on EMNIST ByClass is import
 <tr>
 <td width="50%" valign="top">
 <a href="./models/reports/mnist_digit.confusion.png"><img src="./models/reports/mnist_digit.confusion.png" alt="MNIST normalized confusion matrix" width="100%"></a>
-<br><sub><strong>MNIST Digit Specialist — normalized confusion matrix</strong></sub>
+<br><sub><strong>MNIST Digit Specialist: normalized confusion matrix</strong></sub>
 </td>
 <td width="50%" valign="top">
 <a href="./models/reports/emnist_byclass.confusion.png"><img src="./models/reports/emnist_byclass.confusion.png" alt="EMNIST ByClass normalized confusion matrix" width="100%"></a>
-<br><sub><strong>EMNIST ByClass — normalized confusion matrix across 62 classes</strong></sub>
+<br><sub><strong>EMNIST ByClass: normalized confusion matrix across 62 classes</strong></sub>
 </td>
 </tr>
 </table>
@@ -429,7 +429,7 @@ models/reports/
 └── emnist_byclass.confusion.png
 ```
 
-The JSON reports preserve the classification report, test loss, best validation Macro F1, epoch history, seed and class count—not just a single headline accuracy number.
+The JSON reports preserve the classification report, test loss, best validation Macro F1, epoch history, seed and class count, not just a single headline accuracy number.
 
 ---
 
@@ -970,14 +970,14 @@ Health check:  http://127.0.0.1:8000/api/health
 
 ### Or Start Each Service Manually
 
-**Terminal 1 — Backend**
+**Terminal 1: Backend**
 
 ```powershell
 & ".\backend\.venv\Scripts\Activate.ps1"
 python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000
 ```
 
-**Terminal 2 — Frontend**
+**Terminal 2: Frontend**
 
 ```powershell
 cd frontend
@@ -1251,7 +1251,7 @@ The current architecture is strong for an internship submission, portfolio proje
 
 ## Responsible Use
 
-Handwriting recognition is probabilistic. Similar glyphs—especially across digits, uppercase letters and lowercase letters—may be visually ambiguous even to humans.
+Handwriting recognition is probabilistic. Similar glyphs, especially across digits, uppercase letters and lowercase letters, may be visually ambiguous even to humans.
 
 WriteLens therefore exposes candidate probabilities and confidence instead of presenting a prediction as guaranteed truth. For consequential use cases, model output should support rather than replace human review.
 
@@ -1275,13 +1275,13 @@ WriteLens was developed as a machine-learning internship project and expanded in
 
 ## Acknowledgements
 
-- **MNIST** — handwritten digit benchmark used for the dedicated digit specialist.
-- **EMNIST** — extended handwritten character datasets used for balanced experimentation and 62-class ByClass recognition.
-- **PyTorch & TorchVision** — model training, datasets, augmentation and TorchScript export.
-- **scikit-learn** — stratified validation splitting and evaluation metrics.
-- **FastAPI & SQLAlchemy** — backend API and account/history persistence.
-- **React, TypeScript & Vite** — modern browser application architecture.
-- **OpenCV & Pillow** — practical handwriting preprocessing and image validation.
+- **MNIST**: handwritten digit benchmark used for the dedicated digit specialist.
+- **EMNIST**: extended handwritten character datasets used for balanced experimentation and 62-class ByClass recognition.
+- **PyTorch & TorchVision**: model training, datasets, augmentation and TorchScript export.
+- **scikit-learn**: stratified validation splitting and evaluation metrics.
+- **FastAPI & SQLAlchemy**: backend API and account/history persistence.
+- **React, TypeScript & Vite**: modern browser application architecture.
+- **OpenCV & Pillow**: practical handwriting preprocessing and image validation.
 
 ---
 
@@ -1289,7 +1289,7 @@ WriteLens was developed as a machine-learning internship project and expanded in
 
 ### From handwriting pixels to a complete machine-learning product.
 
-**WriteLens — See What You Write**
+**WriteLens: See What You Write**
 
 `Computer Vision` · `Deep Learning` · `Full Stack` · `Privacy-Aware Design` · `Model Transparency`
 

@@ -14,7 +14,7 @@
 
 **Hear beyond words.**
 
-A privacy-first, full-stack **Speech Emotion Recognition** platform for recording or uploading speech, running local acoustic emotion inference, and turning voice into an interpretable emotional profile — without retaining the original recording.
+A privacy-first, full-stack **Speech Emotion Recognition** platform for recording or uploading speech, running local acoustic emotion inference, and turning voice into an interpretable emotional profile, without retaining the original recording.
 
 <p>
   <img src="https://img.shields.io/badge/Release-1.0.0-7C83FF?style=for-the-badge" alt="Release 1.0.0">
@@ -142,17 +142,17 @@ The screenshots below follow the actual user journey rather than presenting unre
 
 ---
 
-### 2. The analysis workspace — light and dark
+### 2. The analysis workspace: light and dark
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="./docs/screenshots/analyze-light.png"><img src="./docs/screenshots/analyze-light.png" alt="INFLECT analysis workspace in light theme" width="100%"></a>
-      <br><sub><strong>Light Workspace</strong> — full navigation, voice-input controls, recording guidance and signal visualization.</sub>
+      <br><sub><strong>Light Workspace</strong>: full navigation, voice-input controls, recording guidance and signal visualization.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="./docs/screenshots/analyze-dark.png"><img src="./docs/screenshots/analyze-dark.png" alt="INFLECT analysis workspace in dark theme" width="100%"></a>
-      <br><sub><strong>Dark Focus Mode</strong> — compact navigation maximizes analysis space while preserving the same workflow.</sub>
+      <br><sub><strong>Dark Focus Mode</strong>: compact navigation maximizes analysis space while preserving the same workflow.</sub>
     </td>
   </tr>
 </table>
@@ -188,7 +188,7 @@ The core interaction is intentionally staged: capture first, review the sample, 
   <img src="./docs/screenshots/history-dark.png" alt="INFLECT private analysis history" width="100%">
 </a>
 
-<p align="center"><sub><strong>Private Result Archive:</strong> searchable and filterable analyses, summary statistics, selected-result inspection and deletion controls — without keeping the original recording.</sub></p>
+<p align="center"><sub><strong>Private Result Archive:</strong> searchable and filterable analyses, summary statistics, selected-result inspection and deletion controls, without keeping the original recording.</sub></p>
 
 ---
 
@@ -198,11 +198,11 @@ The core interaction is intentionally staged: capture first, review the sample, 
   <tr>
     <td width="50%" valign="top">
       <a href="./docs/screenshots/intelligence-dark.png"><img src="./docs/screenshots/intelligence-dark.png" alt="INFLECT system intelligence page" width="100%"></a>
-      <br><sub><strong>System Intelligence</strong> — model version, signal rate, transient audio handling, ensemble design, dataset strategy and evaluation philosophy.</sub>
+      <br><sub><strong>System Intelligence</strong>: model version, signal rate, transient audio handling, ensemble design, dataset strategy and evaluation philosophy.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="./docs/screenshots/recording-guide-dark.png"><img src="./docs/screenshots/recording-guide-dark.png" alt="INFLECT recording guide" width="100%"></a>
-      <br><sub><strong>Recording Guide</strong> — microphone position, natural speaking volume, noise control and focused sample-length guidance.</sub>
+      <br><sub><strong>Recording Guide</strong>: microphone position, natural speaking volume, noise control and focused sample-length guidance.</sub>
     </td>
   </tr>
 </table>
@@ -350,9 +350,9 @@ The included production model is **INFLECT RAVDESS Synthetic Acoustic Ensemble v
 | Dataset | RAVDESS speech-only |
 | Unique speech clips | **1,440** |
 | Actors | **24** |
-| Train actors | **01–16** |
-| Validation actors | **17–20** |
-| Test actors | **21–24** |
+| Train actors | **01-16** |
+| Validation actors | **17-20** |
+| Test actors | **21-24** |
 | Original training clips | **960** |
 | Synthetic views per training clip | **3** |
 | Effective training examples | **3,840** |
@@ -399,13 +399,13 @@ Training diversity is increased using three label-preserving synthetic variants 
 
 | Split | Accuracy | Macro F1 | UAR |
 |---|---:|---:|---:|
-| Validation — actors 17–20 | **50.00%** | **46.59%** | **48.66%** |
-| Final test — actors 21–24 | **43.75%** | **41.87%** | **42.56%** |
+| Validation: actors 17-20 | **50.00%** | **46.59%** | **48.66%** |
+| Final test: actors 21-24 | **43.75%** | **41.87%** | **42.56%** |
 
 <div align="center">
   <img src="./docs/showcase/confusion-matrix.png" alt="INFLECT held-out RAVDESS confusion matrix" width="720">
   <br>
-  <sub>Held-out RAVDESS test confusion matrix for actors 21–24.</sub>
+  <sub>Held-out RAVDESS test confusion matrix for actors 21-24.</sub>
 </div>
 
 Detailed artifacts are available in:
@@ -759,7 +759,7 @@ INFLECT should not be used as a medical or psychological diagnostic system, lie 
 
 ### INFLECT
 
-**Private speech emotion intelligence — engineered from signal to interface.**
+**Private speech emotion intelligence: engineered from signal to interface.**
 
 <sub>React · TypeScript · FastAPI · PyTorch · TorchAudio · RAVDESS · SQLAlchemy · Alembic</sub>
 
