@@ -41,3 +41,7 @@ Each project folder is self-contained with its own README: start there for insta
 ## Author
 
 Muhammad Saad Jadoon, AI Engineer
+
+## License
+
+All rights reserved. This project is not open source. No part of this code may be copied, modified, or redistributed without permission from Muhammad Saad Jadoon.
